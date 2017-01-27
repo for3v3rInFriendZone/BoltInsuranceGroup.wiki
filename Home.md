@@ -11,7 +11,8 @@ _Bolt insurance group_ is a web application for online insurance purchasing. It 
 6. Voilà
 
 ## For developers
-If you have a desire to continue developing this project, here are a list of technologies we used in this project:   
+If you have a desire to continue developing this project, here are a list of technologies we used in this project:  
+   
 1. [Spring Boot](https://projects.spring.io/spring-boot/) on backend side  
 2. [AngularJS](https://angularjs.org/) on frontend side    
 3. For calculating a insurance price, it was used a [JBoos Drools](https://www.drools.org/) library.  
