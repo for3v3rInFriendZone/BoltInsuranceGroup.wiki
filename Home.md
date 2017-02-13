@@ -4,7 +4,7 @@ _Bolt insurance group_ is a web application for online insurance purchasing. It 
 
 ## How to use this application
 1. Clone or download [this](https://github.com/for3v3rInFriendZone/BoltInsuranceGroup) repository on your machine.
-2. You need to build it with [bower](https://bower.io/): `bower install`
+2. You need to build it with `oneClick.bat` file which will download needed dependencies, install those dependencies and run tests.
 3. After downloading dependencies, you need to import it with application such as [Eclipse](https://eclipse.org/), which has a server inside of it. This is a Maven project.
 4. Start a server in _App.java_ class.
 5. After server has been started, go to this URL: [https://localhost:8443](https://localhost:8443) 
