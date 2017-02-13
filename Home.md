@@ -17,6 +17,3 @@ If you have a desire to continue developing this project, here are a list of tec
 2. [AngularJS](https://angularjs.org/) on frontend side    
 3. For calculating a insurance price, it was used a [JBoos Drools](https://www.drools.org/) library.  
 4. [Postgresql](https://www.postgresql.org/) was used as database.
-
-## Side note  
-This application has a minified version, which is stored in folder [Public](https://github.com/for3v3rInFriendZone/BoltInsuranceGroup/tree/master/SEP-Bolt%20Insurance%20Group/com.bolt.insurance.group.app/src/main/resource). This application works on minificated JavaScript code.
